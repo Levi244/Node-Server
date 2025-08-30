@@ -1,0 +1,13 @@
+{
+    "name": "node-server",
+    "version": "1.0.0",
+    "main": "server.js",
+    "scripts": {
+        "dev": "node --whatch server.js"
+    },
+    "keywords": [],
+    "author": "Levi Ribeiro",
+    "license": "ISC",
+    "description": "Proposta de servidor web criado em sala de aula. Turma FS-26, Digital College Sul."
+
+}
